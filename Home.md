@@ -20,7 +20,7 @@ A production-ready e-commerce monorepo with two apps:
 
 ## Navigation
 
-- [Getting Started](Getting-Started)
+- [Getting Started](https://github.com/developer-samuel/levelup-store/wiki/Getting%E2%80%90Started) 
 - [Architecture](Architecture)
 - [Development](Development)
 - [Infrastructure](Infrastructure)
