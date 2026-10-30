@@ -1,19 +1,27 @@
-├── 🏠 Home
-├── 🚀 Getting Started
-│   ├── Requirements
-│   ├── Installation
-│   └── Setup & Environment
-├── 🏗️ Architecture
-│   ├── Platform Overview
-│   ├── Ecommerce (Hexagonal + DDD + CQRS)
-│   └── Assistant (FastAPI + RAG)
-├── 💻 Development
-│   ├── Docker & Local Stack
-│   ├── Ecommerce
-│   └── Assistant  
-├── ⚙️  Infrastructure
-│   ├── Overview (k3s, ArgoCD, Helm)
-│   ├── Deployment
-│   └── Secrets & Vault
-├── 🔒 Security
-└── 🤝 Contributing 
+## LevelUp Store
+
+**🏠 [Home](Home)**
+
+**🚀 Getting Started**
+- [Requirements](https://github.com/developer-samuel/levelup-store/wiki/Getting%E2%80%90Started)
+- [Installation](Installation)
+- [Setup & Environment](Setup)
+
+**🏗️ Architecture**
+- [Platform Overview](Architecture)
+- [Ecommerce](Architecture-Ecommerce)
+- [Assistant](Architecture-Assistant)
+
+**💻 Development**
+- [Docker & Local Stack](Development-Docker)
+- [Ecommerce](Development-Ecommerce)
+- [Assistant](Development-Assistant)
+
+**⚙️ Infrastructure**
+- [Overview](Infrastructure)
+- [Deployment](Infrastructure-Deployment)         
+- [Secrets & Vault](Infrastructure-Secrets)
+
+**🔒 [Security](Security)**
+
+**🤝 [Contributing](Contributing)**
