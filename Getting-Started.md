@@ -25,9 +25,3 @@ WSL2 Permission Fix
 If you get Permission denied errors on vendor/, node_modules/, var/:
 
 make fix-permissions
-
-Detailed Guides
-
-- Ecommerce Install
-- Assistant Install
-- Environment Setup
