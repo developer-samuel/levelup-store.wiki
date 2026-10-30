@@ -20,9 +20,9 @@ A production-ready e-commerce monorepo with two apps:
 
 ## Navigation
 
-- [Getting Started](https://github.com/developer-samuel/levelup-store/wiki/Getting%E2%80%90Started) 
-- [Architecture](Architecture)
-- [Development](Development)
-- [Infrastructure](Infrastructure)
-- [Security](Security)
-- [Contributing](Contributing)
+- [Getting Started](https://github.com/developer-samuel/levelup-store/wiki/Getting%E2%80%90Started)
+- [Architecture](https://github.com/developer-samuel/levelup-store/wiki/Architecture)
+- [Development](https://github.com/developer-samuel/levelup-store/wiki/Development)
+- [Infrastructure](https://github.com/developer-samuel/levelup-store/wiki/Infrastructure)
+- [Security](https://github.com/developer-samuel/levelup-store/wiki/Security)
+- [Contributing](https://github.com/developer-samuel/levelup-store/wiki/Contributing)
