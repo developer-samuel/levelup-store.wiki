@@ -8,14 +8,15 @@ A production-ready e-commerce monorepo with two apps:
 
 ## Repository Structure
 
-levelup-store/   
-├── apps/
-│   ├── ecommerce/       # Symfony e-commerce app
-│   └── assistant/       # FastAPI AI assistant
-├── docker/              # Shared Docker Compose services
-├── infrastructure/      # Helm, Terraform, Ansible, Kubernetes
-├── docs/                # Shared documentation
-└── Makefile             # Dev commands
+| Path              | Description                          |
+|-------------------|--------------------------------------|
+| `apps/ecommerce/` | Symfony e-commerce app               |
+| `apps/assistant/` | FastAPI AI assistant                 |
+| `docker/`         | Shared Docker Compose services       |
+| `infrastructure/` | Helm, Terraform, Ansible, Kubernetes |
+| `jenkins/`        | Jenkins pipelines                    |
+| `docs/`           | Shared documentation                 |
+| `make/`           | Makefile command modules             | 
 
 ## Navigation
 
